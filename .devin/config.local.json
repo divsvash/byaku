@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(rustc)",
+      "Exec(cargo init)",
+      "Exec(cargo build)",
+      "Exec(grep)",
+      "Exec(sed)",
+      "Exec(cd)",
+      "Exec(python)",
+      "Exec(cargo test)",
+      "Exec(cargo run)",
+      "Exec(sleep)",
+      "Exec(mkdir)",
+      "Exec(find)",
+      "Exec(taskkill)",
+      "Exec(tasklist)"
+    ]
+  }
+}
